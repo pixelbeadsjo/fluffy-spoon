@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PixelandCo — handmade bead accessories and little creative finds.">
+<title>PixelandCo | Handmade Accessories & Creative Finds</title>
+<style>
+:root{--ink:#28243a;--muted:#706b7d;--cream:#fffaf4;--lav:#e9e1ff;--pink:#f8dce8;--mint:#dff3e8;--accent:#7958c8;--line:#eee7e1}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{padding:22px 0;border-bottom:1px solid var(--line);background:#fffdf9}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:18px}.brand{font-size:1.45rem;font-weight:850;letter-spacing:-.06em}.brand span{color:var(--accent)}nav{display:flex;gap:24px;font-size:.92rem;color:var(--muted)}
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.kicker{display:inline-block;padding:7px 13px;background:var(--mint);border-radius:999px;font-size:.78rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;letter-spacing:-.07em;margin:18px 0}h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:520px;color:var(--muted);font-size:1.08rem}
+.cta{display:inline-block;margin-top:15px;padding:13px 22px;background:var(--accent);color:white;border-radius:999px;font-weight:700}
+.art{min-height:360px;border-radius:32px;background:linear-gradient(145deg,var(--lav),var(--pink));display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.art:before,.art:after{content:"";position:absolute;border-radius:50%;background:#fff8; width:180px;height:180px;top:-40px;right:-30px}.art:after{width:120px;height:120px;top:auto;right:auto;bottom:-30px;left:-20px}
+beads{display:block}
+.beads{position:relative;z-index:1;font-size:clamp(2rem,5vw,4rem);line-height:1.5;text-align:center;transform:rotate(-7deg);filter:drop-shadow(0 10px 8px #8a6e9a33)}
+section{padding:52px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:2rem;letter-spacing:-.04em;margin:0}.section-head p{color:var(--muted);margin:8px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;min-height:210px}.swatch{height:100px;border-radius:16px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-size:2.2rem}.card h3{margin:0 0 6px}.card p{color:var(--muted);font-size:.92rem;margin:0}
+.about{background:#f4efff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.about h2{font-size:2rem;line-height:1.15;margin:0 0 12px}.about p{color:var(--muted);margin:0}
+.contact{background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px;text-align:center}.contact h2{margin:0;font-size:2rem}.contact p{color:var(--muted)}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.contact-links a{padding:11px 16px;border:1px solid var(--line);border-radius:999px;font-weight:650}
+footer{padding:26px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:30px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){nav{gap:12px;font-size:.82rem}.hero{grid-template-columns:1fr;padding-top:45px}.art{min-height:270px}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.about{padding:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">pixel<span>&</span>co.</a><nav><a href="#collections">Collections</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<div><span class="kicker">Small details, big personality</span><h1>Made with beads.<br><em>Made to be you.</em></h1><p>Welcome to PixelandCo — a creative little shop for handmade bead accessories, colorful charms, and fun finds that add a personal touch to everyday life.</p><a class="cta" href="#collections">Explore our collections ↗</a></div>
+<div class="art" aria-label="Decorative bead-inspired artwork"><div class="beads">🌷 💜 🧡<br>🩷 ✨ 💚<br>💙 🤍 🌼</div></div>
+</section>
+<section id="collections"><div class="section-head"><h2>A little something for everyone</h2><p>Handmade pieces and playful picks, made to bring a little joy.</p></div>
+<div class="cards">
+<article class="card"><div class="swatch" style="background:#fbe3ed">🧿 💗 ✨</div><h3>Beaded Accessories</h3><p>Colorful bracelets, necklaces, and cute little details crafted with beads.</p></article>
+<article class="card"><div class="swatch" style="background:#e7e0ff">🌈 🧩 💫</div><h3>Pixel Creations</h3><p>Thermal-bead keychains, charms, and pixel-inspired handmade pieces.</p></article>
+<article class="card"><div class="swatch" style="background:#e2f4e9">🎁 🌸 🛍️</div><h3>Creative Finds</h3><p>A growing mix of fun accessories and thoughtfully selected everyday finds.</p></article>
+</div></section>
+<section id="about"><div class="about"><div><span class="kicker">Our little corner</span><h2>Creativity in every detail.</h2></div><p>PixelandCo is all about expressing your style through colorful, cheerful accessories. From handmade bead creations to unique little finds, we love pieces that feel personal, playful, and full of character. Our collection may grow and change, but creativity is always at the heart of it.</p></div></section>
+<section id="contact"><div class="contact"><h2>Say hello 💌</h2><p>Questions, custom ideas, or just want to get in touch? We’d love to hear from you.</p><div class="contact-links"><a href="mailto:sarahbibars07@gmail.com">sarahbibars07@gmail.com</a><a href="tel:+962791624882">+962 79 162 4882</a></div><p style="margin-top:20px;font-size:.9rem">Contact person: Linda Nakawa</p></div></section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> PixelandCo. All rights reserved.</span><span>Handmade with creativity and care.</span></div></footer>
+</body></html>
